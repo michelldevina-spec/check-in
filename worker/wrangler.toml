@@ -1,0 +1,8 @@
+name = "check-in-anthropic-proxy"
+main = "src/index.js"
+compatibility_date = "2026-06-01"
+
+# Set the allowed origin for your deployed GitHub Pages site.
+# Update this after you know the exact Pages URL.
+[vars]
+ALLOWED_ORIGIN = "https://michelldevina-spec.github.io"
